@@ -1,3 +1,21 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #efe2d3;
+    background-image:
+      radial-gradient(ellipse 80% 60% at 50% 0%, rgba(255, 250, 244, 0.9) 0%, rgba(255, 250, 244, 0) 70%),
+      linear-gradient(170deg, #f7efe6 0%, #ecdcc9 50%, #d8bea2 100%);
+    background-attachment: fixed;
+    letter-spacing: -0.01em;
+  }
+
+  .dark body {
+    background-color: #241a15;
+    background-image:
+      radial-gradient(ellipse 80% 60% at 50% 0%, rgba(154, 107, 71, 0.22) 0%, rgba(154, 107, 71, 0) 70%),
+      linear-gradient(170deg, #2e221b 0%, #241a15 55%, #1a120e 100%);
+  }
+}
